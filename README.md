@@ -158,4 +158,4 @@ open = ["kitty --directory {path}", "kitty --directory {path} -e npm run dev"]
 
 ## License
 
-MIT
+MIT. Built by [Ayush Jamwal](https://ajstars.in).
